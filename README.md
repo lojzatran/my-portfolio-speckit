@@ -53,6 +53,21 @@ graph TD
 
 ---
 
+# Screenshots
+
+### Desktop View
+
+![Desktop View](screenshots/desktop_view.png)
+
+### Mobile View
+
+<p align="center">
+  <img src="screenshots/mobile_view.png" width="300" alt="Mobile View" />
+  <img src="screenshots/mobile_menu.png" width="300" alt="Mobile Menu" />
+</p>
+
+---
+
 # Human notes by me
 
 ### Introduction
