@@ -20,6 +20,18 @@ export function Header() {
     return () => window.removeEventListener("scroll", handler);
   }, []);
 
+  // Lock body scroll when menu is open
+  useEffect(() => {
+    if (menuOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [menuOpen]);
+
   const closeMenu = () => setMenuOpen(false);
 
   return (
@@ -63,6 +75,15 @@ export function Header() {
         </button>
       </div>
 
+      {/* Backdrop — closes menu when clicking outside */}
+      {menuOpen && (
+        <div
+          class="mobile-nav-backdrop"
+          onClick={closeMenu}
+          aria-hidden="true"
+        />
+      )}
+
       {/* Mobile nav drawer */}
       <nav
         id="mobile-nav"
@@ -70,6 +91,26 @@ export function Header() {
         aria-label="Mobile navigation"
         aria-hidden={!menuOpen}
       >
+        <button
+          class="mobile-menu-close"
+          onClick={closeMenu}
+          aria-label="Close menu"
+        >
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
         {NAV_LINKS.map((link) => (
           <a
             key={link.href}
