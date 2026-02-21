@@ -43,6 +43,7 @@ Always add a README.md file to the project and keep it updated with the latest i
 - Development instructions - use steps by step description.
 - Deployment instructions - use steps by step description.
 - Sitemap drawn using mermaid.js (very important)
+- Example screenshots of the site on desktop and mobile.
 
 ### VII. Testing
 

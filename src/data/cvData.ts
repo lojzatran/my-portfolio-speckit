@@ -114,20 +114,20 @@ const cvData: CVData = {
       title: "commercetools Adyen Integration",
       description:
         "Integration between commercetools platform and the Adyen payment platform.",
-      link: "",
+      link: "https://github.com/commercetools/commercetools-adyen-integration",
       techStack: ["Node.js"],
     },
     {
       title: "commercetools TypeScript SDK",
       description:
         "Official TypeScript SDK for the commercetools commerce platform.",
-      link: "",
+      link: "https://github.com/commercetools/commercetools-sdk-typescript",
       techStack: ["Node.js", "TypeScript"],
     },
     {
       title: "ara.cz",
       description: "Web page for travellers. A Grails-based travel portal.",
-      link: "",
+      link: "https://ara.cz",
       techStack: ["Grails"],
     },
   ],
